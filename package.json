@@ -1,0 +1,30 @@
+{
+  "name": "tiktok-live-game-platform",
+  "version": "3.57.0",
+  "private": true,
+  "type": "module",
+  "description": "A TikTok LIVE game platform hosting eighty independent games (incl. TEAM ARENA with thirty-six team, word-duel, battle-royale and duel formats, HANGMAN and 49 interactive word, maths, geography and quiz games) (Flagle Live, TRAVLE Live, Blindle, Findle Live, CROSSDLE Live, TWISTLE Live, Oracle, Colorblindle, Colordle, Structle, Textle, Rangedle, Codedle, Shapedle, Forbackle, Shiftle, Wordle, Betweendle, Comparable, Minedle, Linedle, Citydle, Towndle, Expandle, Fixle, Contexto, Numberblindle, Boxdle, Sudoku, Memory, Blossom, Word Shuffle, Team Arena) behind one game-selector screen, each reading real audience chat as guesses. Word games can be played in English, Bahasa Indonesia, Bahasa Melayu (Malaysia) or any mix.",
+  "main": "start.js",
+  "scripts": {
+    "start": "node --max-old-space-size=340 start.js",
+    "build:lexicon": "node tools/build-lexicon.mjs",
+    "audit:lexicon": "node tools/audit-lexicon.mjs",
+    "check:towns": "node tools/check-towns.mjs",
+    "import:wordlist": "node tools/import-wordlist.mjs",
+    "review:unknown": "node tools/review-unknown-towndle.mjs",
+    "build:linxicon": "node tools/build-linxicon-hubs.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "socket.io": "^4.7.5",
+    "tiktok-live-connector": "^2.4.4",
+    "wink-lemmatizer": "^3.0.4",
+    "word-list": "^4.0.0",
+    "ws": "^8.18.0"
+  }
+}
