@@ -7,7 +7,13 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 322
+## What's new in 324
+- **LINXICON:** lowest memory - nothing is loaded until somebody opens the game, vectors are released after 5 idle minutes, and the loader/tables are smaller. See CHANGES_UPDATE_324.md.
+
+## Earlier: What's new in 323
+- **LINXICON:** loads instantly and no longer fails - the word vectors are now bundled in `app.pack` (no 44 MB download at runtime). See CHANGES_UPDATE_323.md.
+
+## Earlier: What's new in 322
 - **NEW GAME: LINXICON** - the chat builds one shared chain of meaning between two corner words (see CHANGES_UPDATE_322.md). Uses CONTEXTO's word vectors; first round waits for them to load.
 
 ## Earlier: 321
