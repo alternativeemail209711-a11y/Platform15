@@ -1,4 +1,4 @@
-# CRAFT platform (compact deploy build of UPDATE_322)
+# CRAFT platform (compact deploy build of UPDATE_325)
 
 Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platform, 84 games), `.env.example`, `.gitignore`, `README.md`, plus a `data/` folder for your shipped setup file.
 
@@ -7,7 +7,10 @@ Same layout as before: `package.json`, `start.js`, `app.pack` (the whole platfor
 2. Render: Build Command `npm install`, Start Command `npm start`. Environment variables are unchanged.
 3. First start prints `[launcher] unpacked 641 files`, `[STARTUP] Port is open ...`, `[STARTUP] Platform ready after N s`, `[TEAMARENA] Mounted ... 36 formats`, `[HANGMAN] Mounted ...` and 51 `[...] Mounted at /<game>` lines. Saved settings under `app/data/` are never overwritten.
 
-## What's new in 324
+## What's new in 325
+- **LINXICON:** sensible words and links (everyday nouns only for corners and chains, links must also pass a nearest-neighbour test), every guess is shown on the board linked or not, and the two main words are big START / GOAL plaques that look different from the audience's words. See CHANGES_UPDATE_325.md.
+
+## Earlier: What's new in 324
 - **LINXICON:** lowest memory - nothing is loaded until somebody opens the game, vectors are released after 5 idle minutes, and the loader/tables are smaller. See CHANGES_UPDATE_324.md.
 
 ## Earlier: What's new in 323

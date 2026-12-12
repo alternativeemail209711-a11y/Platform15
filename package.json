@@ -12,7 +12,8 @@
     "check:towns": "node tools/check-towns.mjs",
     "import:wordlist": "node tools/import-wordlist.mjs",
     "review:unknown": "node tools/review-unknown-towndle.mjs",
-    "build:linxicon": "node tools/build-linxicon-hubs.mjs"
+    "build:linxicon": "node tools/build-linxicon-hubs.mjs",
+    "build:linxicon-lex": "node tools/build-linxicon-lex.mjs"
   },
   "engines": {
     "node": ">=18.18.0"
